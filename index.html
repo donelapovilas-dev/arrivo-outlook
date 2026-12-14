@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Siųsti į Arrivo</title>
+<link rel="stylesheet" href="addin.css">
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<script src="addin.js" defer></script>
+</head>
+<body>
+<main>
+  <p id="status" role="status" aria-live="polite">Kraunama…</p>
+  <form id="pair" hidden>
+    <h1>Susieti su Arrivo</h1>
+    <ol>
+      <li>Arrivo atverkite Nustatymai → Dokumentų skaitymas.</li>
+      <li>Skiltyje „Naujojo Outlook priedas“ įjunkite failų priėmimą ir spauskite „Susieti Outlook“.</li>
+      <li>Parodytą kodą įrašykite čia.</li>
+    </ol>
+    <label for="code">Kodas iš Arrivo</label>
+    <input id="code" inputmode="numeric" autocomplete="off" maxlength="9" required>
+    <button type="submit">Susieti</button>
+  </form>
+  <form id="files" hidden>
+    <h1>Siųsti į Arrivo</h1>
+    <fieldset>
+      <legend>Laiško failai</legend>
+      <ul id="list"></ul>
+    </fieldset>
+    <p id="others" hidden></p>
+    <button type="submit" id="send">Siųsti į Arrivo</button>
+  </form>
+</main>
+</body>
+</html>
